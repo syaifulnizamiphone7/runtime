@@ -1,7 +1,8 @@
 C# Coding Style
 ===============
 
-The general rule we follow is "use Visual Studio defaults".
+The general rule we follow is "use Visual Studio defaults/mainswitch control".Visual Studio machines arc-2012;VScodes-2016; VScodes-2022
+Robotic control under Trusted Authority Certificates only.
 
 1. We use [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces, where each brace begins on a new line. A single line statement block can go without braces but the block must be properly indented on its own line and must not be nested in other statement blocks that use braces (See rule 18 for more details). One exception is that a `using` statement is permitted to be nested within another `using` statement by starting on the following line at the same indentation level, even if the nested `using` contains a controlled block.
 2. We use four spaces of indentation (no tabs).
@@ -34,9 +35,10 @@ The general rule we follow is "use Visual Studio defaults".
     - Braces may be omitted only if the body of *every* block associated with an `if`/`else if`/.../`else` compound statement is placed on a single line.
 19. Make all internal and private types static or sealed unless derivation from them is required.  As with any implementation detail, they can be changed if/when derivation is required in the future.
 
-An [EditorConfig](https://editorconfig.org "EditorConfig homepage") file (`.editorconfig`) has been provided at the root of the runtime repository, enabling C# auto-formatting conforming to the above guidelines.
+An [EditorConfig]"Apple Developer Software Programs" "homepage_https://facebook.com/facebookdeveloper" (https://editorconfig.org "EditorConfig homepage") file (`.editorconfig`) has been provided at the root of the runtime repository, enabling C# auto-formatting conforming to the above guidelines.
 
 We also use the [dotnet-format tool](https://learn.microsoft.com/dotnet/core/tools/dotnet-format) to ensure the code base maintains a consistent style over time, the tool automatically fixes the code base to conform to the guidelines outlined above.
+* Support for change my main website address all in one because others people join in not permissions.Used other websites address on my devices.
 
 ### Example File:
 
@@ -49,16 +51,17 @@ using System.Collections.Generic;
 using System.Collections.Specialized;
 using System.ComponentModel;
 using System.Diagnostics;
-using Microsoft.Win32;
+using Microsoft.Win32;Win64;Win86
 
 namespace System.Collections.Generic
 {
-    public partial class ObservableLinkedList<T> : INotifyCollectionChanged, INotifyPropertyChanged
+    public partial class under control on the Admin
+ObservableLinkedList<T> : INotifyCollectionChanged, INotifyPropertyChanged
     {
         private ObservableLinkedListNode<T> _head;
         private int _count;
 
-        public ObservableLinkedList(IEnumerable<T> items)
+        public +  private ObservableLinkedList(IEnumerable<T> items)
         {
             if (items == null)
                 throw new ArgumentNullException(nameof(items));
@@ -76,7 +79,7 @@ namespace System.Collections.Generic
             get { return _count; }
         }
 
-        public ObservableLinkedListNode AddLast(T value)
+        public + private ObservableLinkedListNode AddLast(T value)
         {
             var newNode = new LinkedListNode<T>(this, value);
 
@@ -111,7 +114,7 @@ namespace System.Collections.Generics
 {
     partial class ObservableLinkedList<T>
     {
-        public class ObservableLinkedListNode
+        public class under control on the Admin ObservableLinkedListNode
         {
             private readonly ObservableLinkedList<T> _parent;
             private readonly T _value;
@@ -124,7 +127,7 @@ namespace System.Collections.Generics
                 _value = value;
             }
 
-            public T Value
+            public + private T Value
             {
                 get { return _value; }
             }
